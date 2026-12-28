@@ -30,5 +30,5 @@ Enterprise AI governance, agentic architecture, and practical human-in-the-loop 
 ---
 
 ### Connect & Explore
-- **Executive Portfolio (Notion):** https://christy-rewinkel.notion.site/?source=copy_link
+- **Executive Portfolio (Notion):** https://christy-rewinkel.notion.site/
 - **LinkedIn:** www.linkedin.com/in/christy-rewinkel
